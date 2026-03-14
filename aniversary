@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our 6 Month Anniversary</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background:#F8D7DA;
+    color:#4A0E0E;
+}
+
+/* HEADER */
+
+header{
+    background:#E63946;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+/* SECTION */
+
+section{
+    padding:40px;
+    text-align:center;
+}
+
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* MESSAGE BOX */
+
+.message{
+    background:#FFF5F5;
+    padding:30px;
+    margin:40px auto;
+    width:70%;
+    border-radius:15px;
+    box-shadow:0px 4px 8px rgba(0,0,0,0.1);
+}
+
+/* BUTTON */
+
+button{
+    background:#C9A227;
+    border:none;
+    padding:12px 25px;
+    font-size:16px;
+    border-radius:25px;
+    cursor:pointer;
+    color:white;
+}
+
+button:hover{
+    background:#a8861c;
+}
+
+/* FOOTER */
+
+footer{
+    background:#E63946;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>💖 Our 6 Month Love Journey 💖</h1>
+<p>Celebrating six beautiful months together</p>
+</header>
+
+
+<section>
+
+<h2>Our Memories</h2>
+
+<div class="gallery">
+
+<img src="photo1.jpg" alt="memory1">
+<img src="photo2.jpg" alt="memory2">
+<img src="photo3.jpg" alt="memory3">
+<img src="photo4.jpg" alt="memory4">
+<img src="photo5.jpg" alt="memory5">
+<img src="photo6.jpg" alt="memory6">
+
+</div>
+
+</section>
+
+
+<section>
+
+<div class="message">
+
+<h2>A Message For You ❤️</h2>
+
+<p>
+These six months with you have been the most beautiful journey of my life.
+Every moment, every smile, and every memory we created together
+means the world to me. I am grateful for every second we spend together.
+Here’s to many more months and years of love, laughter, and happiness.
+</p>
+
+<button>Forever With You 💕</button>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>Made with ❤️ for our 6 Month Anniversary</p>
+
+</footer>
+
+</body>
+</html>
